@@ -35,6 +35,7 @@ Investing in industrial plots within the YEIDA region offers a blend of strategi
 [ERM Global Investors](https://www.ermglobalinvestors.com/) specializes in facilitating such investments, offering expert guidance and a curated selection of prime industrial plots. With our assistance, you can seamlessly secure a plot that aligns with your business objectives.
 
 **Address :-** B-101, 1st Floor, Urbtech Trade Centre, Sector -132, GB Nagar, Noida Expressway, UP-201304
+
 **Number :- **9711199915
 
 **Website :-** https://www.ermglobalinvestors.com/ 
