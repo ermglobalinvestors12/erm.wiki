@@ -36,7 +36,7 @@ Investing in industrial plots within the YEIDA region offers a blend of strategi
 
 **Address :-** B-101, 1st Floor, Urbtech Trade Centre, Sector -132, GB Nagar, Noida Expressway, UP-201304
 
-**Number :- **9711199915
+**Number :-** 9711199915
 
 **Website :-** https://www.ermglobalinvestors.com/ 
 
