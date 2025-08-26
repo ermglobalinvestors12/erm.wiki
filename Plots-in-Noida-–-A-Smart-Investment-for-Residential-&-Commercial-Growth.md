@@ -45,12 +45,16 @@ With Jewar Airport just a short drive away, Noida plots are set to witness highe
 ### FAQs
 **Q1: What is the minimum plot size available in Noida?**
  Ans: **Residential plots** start from **100 sq. yd. and go up to 500+ sq. yd**.
+
 **Q2: Which sectors are prime for investment?**
  Ans: **Sector 76, 18, 20, 22D, and 25** are among the most sought-after sectors.
+
 **Q3: What is the price range for residential plots?**
  Ans: Prices start from ₹2.10 Lakh per sq. yd., varying based on size and sector.
+
 **Q4: Are the plots government-approved?**
  Ans: Yes, all plots are approved by the Noida Authority, ensuring legal safety.
+
 **Q5: Can plots in Noida be used for commercial purposes?**
  Ans: Yes, selected sectors like 22A and 22D have **commercial plots** available for business investment.
 
